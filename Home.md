@@ -6,4 +6,4 @@ Welcome to the landscape_steiner wiki!
   - Different _flavours_ of Steiner Trees Problems, with definitions and complexity results. 
 
 
-- [another item here]
+- another item here
