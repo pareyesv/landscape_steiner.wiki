@@ -1,11 +1,68 @@
 Welcome to the landscape_steiner wiki!
 
+## Roadmap/draft
+
+### Motivation
+
+### SteinLib
+
+- [ ] code STP format parser
+
+#### documentation
+
+- [web](http://steinlib.zib.de/showset.php?ALUE)
+- [paper](https://www.researchgate.net/publication/234053614_SteinLib_An_Updated_Library_on_Steiner_Tree_Problems_in_Graphs)
+
+#### types
+
+- rectilinear graphs
+- VLSI
+
+### Introduction to Steiner Trees
+
+- definition
+- applications
+    - (capacitated) network design
+
+### Methodology
+
+#### graph reduction & clustering
+
+##### quotient graphs
+
+- methods
+    - selection/benchmark
+
+##### landscape function
+
+- threshold: parameter tuning
+    - Bayesian Optimization
+- metrics
+    - time
+    - total length
+
+##### parallel?
+
+### Case Study (template)
+
+#### model
+#### benchmark
+
+- baseline: networkx
+- our pre-processing methodology
+
+### Future Work
+
+- Dynamic Steiner Tree
+
 ## Notes
 
 - [Practical Approach to a Steiner Tree Problem](https://gis.stackexchange.com/questions/307336/generating-steiner-tree-using-network-x-in-python)
 
 ## References
 
+- [Optimal Interconnection Trees in the Plane: Theory, Algorithms and Applications - Marcus Brazil, Martin Zachariasen - Google Books](https://books.google.es/books?id=TPNICAAAQBAJ&printsec=frontcover&dq=inauthor:%22Martin+Zachariasen%22&hl=en&sa=X&ved=2ahUKEwi0krbdpM3qAhXV8OAKHTauDrcQuwUwAHoECAMQCA#v=onepage&q&f=false)
+- [Network Design, Theory and Application](https://depositonce.tu-berlin.de/bitstream/11303/4265/1/matuschke_jannik.pdf)
 - [A Compendium on Steiner Tree Problems](http://theory.cs.uni-bonn.de/info5/steinerkompendium/netcompendium.pdf)
   - Different _flavours_ of Steiner Trees Problems, with definitions and complexity results. 
 
