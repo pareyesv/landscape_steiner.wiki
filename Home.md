@@ -55,7 +55,8 @@ Welcome to the landscape_steiner wiki!
     - a subgraph connecting all the terminals with minimum cost
 
 Ref: [tfm-net-design](https://upcommons.upc.edu/handle/2117/98465)
- 
+- [prize-collecting Steiner Tree](https://homepage.univie.ac.at/ivana.ljubic/research/pcstp/)
+
 #### model
 #### benchmark
 
