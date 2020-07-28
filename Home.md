@@ -45,6 +45,17 @@ Welcome to the landscape_steiner wiki!
 
 ### Case Study (template)
 
+#### Distribution network design
+
+- given an undirected, connected graph, with (multi)edges
+    - nodes: junctions, clients, suppliers
+    - subset of the nodes to be connected (terminal): clients & suppliers
+    - edges: cost of connecting nodes a to b (either clients or suppliers)
+- goal
+    - a subgraph connecting all the terminals with minimum cost
+
+Ref: [tfm-net-design](https://upcommons.upc.edu/handle/2117/98465)
+ 
 #### model
 #### benchmark
 
