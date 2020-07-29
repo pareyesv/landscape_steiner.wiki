@@ -1,39 +1,28 @@
 Welcome to the landscape_steiner wiki!
 
-## Roadmap/draft
+## Motivation
 
-### Motivation
-
-### SteinLib
-
-- [ ] code STP format parser
-
-#### documentation
-
-- [web](http://steinlib.zib.de/showset.php?ALUE)
-- [paper](https://www.researchgate.net/publication/234053614_SteinLib_An_Updated_Library_on_Steiner_Tree_Problems_in_Graphs)
-
-#### types
-
-- rectilinear graphs
-- VLSI
-
-### Introduction to Steiner Trees
+## Introduction to Steiner Trees
 
 - definition
 - applications
     - (capacitated) network design
 
-### Methodology
+### Prize-collecting Steiner Tree
 
-#### graph reduction & clustering
+- Intro to [prize-collecting Steiner Tree](https://homepage.univie.ac.at/ivana.ljubic/research/pcstp/)
+- [Solving the Prize-Collecting Steiner Tree Problem to Optimality](https://archive.siam.org/meetings/alenex05/papers/06iljubic.pdf)
 
-##### quotient graphs
+## Methodology
+
+### graph reduction & clustering
+
+#### quotient graphs
 
 - methods
     - selection/benchmark
 
-##### landscape function
+#### landscape function
 
 - threshold: parameter tuning
     - Bayesian Optimization
@@ -41,11 +30,11 @@ Welcome to the landscape_steiner wiki!
     - time
     - total length
 
-##### parallel?
+#### parallel?
 
-### Case Study (template)
+## Case Studies
 
-#### Distribution network design
+### Distribution network design
 
 - given an undirected, connected graph, with (multi)edges
     - nodes: junctions, clients, suppliers
@@ -54,16 +43,26 @@ Welcome to the landscape_steiner wiki!
 - goal
     - a subgraph connecting all the terminals with minimum cost
 
-Ref: [tfm-net-design](https://upcommons.upc.edu/handle/2117/98465)
-- [prize-collecting Steiner Tree](https://homepage.univie.ac.at/ivana.ljubic/research/pcstp/)
+- [TFM: Diseño de herramienta de expansión óptima de red de gas natural](https://upcommons.upc.edu/handle/2117/98465)
 
-#### model
-#### benchmark
+### Application in Mining
 
+- [Underground mine plan optimisation](https://minerva-access.unimelb.edu.au/handle/11343/228864)
+
+### benchmark
+
+- SteinLib
+    - code STP format parser
+    - documentation
+        - [web](http://steinlib.zib.de/showset.php?ALUE)
+        - [paper](https://www.researchgate.net/publication/234053614_SteinLib_An_Updated_Library_on_Steiner_Tree_Problems_in_Graphs)
+    - types
+        - rectilinear graphs
+        - VLSI
 - baseline: networkx
 - our pre-processing methodology
 
-### Future Work
+## Future Work
 
 - Dynamic Steiner Tree
 
