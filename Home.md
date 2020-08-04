@@ -76,4 +76,5 @@ Welcome to the landscape_steiner wiki!
 - [Network Design, Theory and Application](https://depositonce.tu-berlin.de/bitstream/11303/4265/1/matuschke_jannik.pdf)
 - [A Compendium on Steiner Tree Problems](http://theory.cs.uni-bonn.de/info5/steinerkompendium/netcompendium.pdf)
   - Different _flavours_ of Steiner Trees Problems, with definitions and complexity results.
+- [Steiner Tree Problems With Profits](https://www.researchgate.net/profile/Alysson_Costa/publication/228351834_Steiner_Tree_Problems_With_Profits/links/0912f507e99938b143000000.pdf)
 - [Aplicaciones en la industria del problema de Steiner y su resolución mediante algoritmos genéticos](http://bibing.us.es/proyectos/abreproy/92106/fichero/TFG-2106-MARTINEZ.pdf)
