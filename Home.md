@@ -62,6 +62,31 @@ Welcome to the landscape_steiner wiki!
 - baseline: networkx
 - our pre-processing methodology
 
+## The Prize Collection Growing (as in) Tree Problem
+
+Let $G=(V,E)$ be a graph and $t=1, 2, \ldots, T$ be time periods or steps. A growing tree within $G$ is a sequence $S_t=(V_t,E_t), t=1, \ldots, T$ of trees where $V_t \subset V_{t+1} \subset V$ and  $E_t \subset E_{t+1} \subset E$ for all $t=1, ..., T-1$
+
+In the Prize Collection Growing Tree Problem (PCGTP) we are given the graph $G=(V,E)$ and time periods, but also two with weights functions $p(v), v \in V$ and $c(e), e \in E$, as well as a budget function $C(t), t=1, \ldots, T$.
+
+We are looking for a growing tree such that
+
+- It complies with the budget constraint, i.e.
+  \[
+    (\forall t>0) \ \ \sum_{e\in E_{t}-E_{t-1}} c(e) \ \le \ C(t),
+  \]
+- It has a maximum value
+  \[
+    \sum_{t=1}^{T} \sum_{v \in V_t} p(v)
+  \]
+
+
+\subsection{Comments}
+
+
+- Let $S_0=(V_0,E_0)$ be a tree which is a subgraph of $G$. We say that $S$ is constructable if there exist a a growing tree $(S_t,E_t)$ that complies with the  budget constraints and such that $S_T=V_0, E_T=E_0$.
+
+
+
 ## Future Work
 
 - Dynamic Steiner Tree
