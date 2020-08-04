@@ -71,21 +71,18 @@ In the Prize Collection Growing Tree Problem (PCGTP) we are given the graph $G=(
 We are looking for a growing tree such that
 
 - It complies with the budget constraint, i.e.
-  \[
-    (\forall t>0) \ \ \sum_{e\in E_{t}-E_{t-1}} c(e) \ \le \ C(t),
-  \]
+$ (\forall t>0) \ \ \sum_{e\in E_{t}-E_{t-1}} c(e) \ \le \ C(t), $
+
 - It has a maximum value
-  \[
+$
     \sum_{t=1}^{T} \sum_{v \in V_t} p(v)
-  \]
+$
 
 
 \subsection{Comments}
 
 
 - Let $S_0=(V_0,E_0)$ be a tree which is a subgraph of $G$. We say that $S$ is constructable if there exist a a growing tree $(S_t,E_t)$ that complies with the  budget constraints and such that $S_T=V_0, E_T=E_0$.
-
-
 
 ## Future Work
 
