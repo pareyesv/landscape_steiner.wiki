@@ -84,9 +84,9 @@ $
 
 - Let $S_0=(V_0,E_0)$ be a tree which is a subgraph of $G$. We say that $S$ is constructable if there exist a a growing tree $(S_t,E_t)$ that complies with the  budget constraints and such that $S_T=V_0, E_T=E_0$.
 
-- If $p=c=1$ and $C(t)$ is integer, then all growing trees have the same value: They add $C(t)$ nodes per period and therefore achieve a value of $p |T|(|T|-2))/2 C(t)$.
+- If $p=c=1$ and $C(t)$ is integer, then all growing trees have the same value: They add $C(t)$ nodes per period and therefore achieve a value of $p |T|(|T|-1))/2 C(t)$.
 
-- What is the complexity?
+- Complexity. Given an instance of the knapsack problem, i.e., $N$ objects with values $v(i)$ and weights $w(i), i=1, \ldots, N$, and a total capacity $W$, then we can consider a "star" Graph with nodes $0, 1, \ldots$, where node 0 is connected with an arc of weight $e(0,i)=w(i)$ and where $p(i)=v(i)$ for $i=1,\ldots,N$ and $p(0)=0$ and a unique time period. It follows that finding an optimal growing tree in this star graph also finds a set of objects that complies with the total capacity and therefore solves the knapsack problem, hence finding the best growing tree is NP-Hard. 
 
 ## Future Work
 
