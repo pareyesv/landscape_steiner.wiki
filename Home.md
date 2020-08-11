@@ -84,6 +84,10 @@ $
 
 - Let $S_0=(V_0,E_0)$ be a tree which is a subgraph of $G$. We say that $S$ is constructable if there exist a a growing tree $(S_t,E_t)$ that complies with the  budget constraints and such that $S_T=V_0, E_T=E_0$.
 
+- If $p=c=1$ and $C(t)$ is integer, then all growing trees have the same value: They add $C(t)$ nodes per period and therefore achieve a value of $p |T|(|T|-2))/2 C(t)$.
+
+- What is the complexity?
+
 ## Future Work
 
 - Dynamic Steiner Tree
